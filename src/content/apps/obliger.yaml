@@ -1,13 +1,13 @@
 name: Obliger
 tagline: Shared recurring tasks for small groups.
 description: Households, families, and teams have shared responsibilities that no app managed quite right.  Shared calendars, shared to-do lists, nothing scratched the necessary itch. So I built it.
-status: coming soon!
+status: live
 initial: O
 tile: accent
 order: 1
 links:
   - label: Android
-    href: https://obligerapp.com
+    href: https://play.google.com/store/apps/details?id=com.bakumshakum.Obliger
     primary: true
   - label: Apple
     href: https://obligerapp.com
